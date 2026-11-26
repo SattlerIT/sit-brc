@@ -4,6 +4,109 @@ Alle wesentlichen Änderungen werden in dieser Datei dokumentiert.
 
 ---
 
+## v4.1 – 2026-11-26
+
+*Die deutsche Fassung dieses Abschnitts steht unter der englischen.*
+
+Version 4.1 makes the result of a backup easier to understand: files that
+a running program is currently using no longer count as errors. In
+addition, empty folders are backed up, and Czech is the ninth language.
+
+### New – Skipped files
+- Files that a running program is currently using, such as caches or
+  browser lock files, are listed as **skipped** instead of as errors
+- After the run, the button **“Skipped: n”** on the Backup page and
+  “Show details” in the Overview open the list; for each file it states
+  the reason in plain words: in use or locked, protected by Windows, or
+  removed during the backup
+- Tick files or folders and click **“Exclude in future”**: the next runs
+  of this profile leave them out; they can be removed again under
+  “Exclusions” on the Backup page
+- Real errors, such as a full target drive, remain highlighted
+- Old Windows link folders such as “My Pictures” inside Documents are
+  passed over; the actual folders Pictures, Music and Videos are backed
+  up as before
+- After the update, the last run with version 4.0 is shown the same way;
+  the list is taken from its log
+
+### New – Empty folders
+- Empty folders are backed up and created again on restore, in the file
+  backup and in the Backup (.brc); some programs expect certain folders
+  even when they are empty
+- Can be switched off under “Config” with “Include empty folders”
+
+### Operation
+- The **Stop** button is only active while a task is actually running
+- With the tick set, the last used target drive is ready at the next
+  start
+- Restore: if a backup comes from another PC or user, a clear hint points
+  to the option **“Other system”**
+- BRC also runs on PCs and notebooks with older or less powerful
+  processors
+- If BRC cannot start, for example because a virus scanner blocks it, the
+  start program shows a message with the reason
+
+### Languages, help and manual
+- **Czech** as the ninth program language
+- Help and manual (German and English) updated to 4.1
+
+Thanks to RQ68 for the Czech translation and to everyone who tested BRC
+and sent feedback – especially Ingo and the readers of Deskmodder.
+
+---
+
+## v4.1 – 2026-11-26 (Deutsch)
+
+Version 4.1 macht das Ergebnis einer Sicherung verständlicher: Dateien,
+die ein laufendes Programm gerade benutzt, gelten nicht mehr als Fehler.
+Dazu werden leere Ordner mitgesichert, und Tschechisch ist die neunte
+Sprache.
+
+### Neu – Ausgelassene Dateien
+- Dateien, die ein laufendes Programm gerade benutzt, etwa Zwischenspeicher
+  oder Sperrdateien von Browsern, stehen als **ausgelassen** in der Liste
+  statt als Fehler
+- Nach dem Lauf öffnen der Knopf **„Ausgelassen: n“** auf der Backup-Seite
+  und „Einzelheiten anzeigen“ in der Übersicht die Liste; zu jeder Datei
+  steht der Grund in Worten: in Gebrauch oder gesperrt, von Windows
+  geschützt oder während der Sicherung entfernt
+- Dateien oder Ordner anhaken und **„Künftig ausschließen“** klicken: Die
+  nächsten Läufe dieses Profils lassen sie aus; entfernen lassen sie sich
+  wieder unter „Ausschlüsse“ auf der Backup-Seite
+- Echte Fehler, etwa ein volles Ziellaufwerk, bleiben hervorgehoben
+- Alte Verweise von Windows wie „Eigene Bilder“ im Ordner Dokumente werden
+  übergangen; die eigentlichen Ordner Bilder, Musik und Videos werden wie
+  bisher gesichert
+- Nach dem Update erscheint auch der letzte Lauf mit Version 4.0 so; die
+  Liste wird aus seinem Protokoll übernommen
+
+### Neu – Leere Ordner
+- Leere Ordner werden mitgesichert und beim Restore wieder angelegt, in
+  der Dateisicherung und im Backup (.brc); manche Programme erwarten
+  bestimmte Ordner, auch wenn diese leer sind
+- Abschaltbar unter „Konfig“ mit „Leere Ordner mitsichern“
+
+### Bedienung
+- Der **Stopp**-Knopf ist nur aktiv, solange wirklich ein Vorgang läuft
+- Ist der Haken gesetzt, steht beim nächsten Start das zuletzt benutzte
+  Ziellaufwerk bereit
+- Restore: Stammt eine Sicherung von einem anderen PC oder Benutzer,
+  führt ein klarer Hinweis zur Option **„Anderes System“**
+- BRC läuft auch auf PCs und Notebooks mit älteren oder schwächeren
+  Prozessoren
+- Kann BRC nicht starten, etwa weil ein Virenscanner es blockiert, zeigt
+  das Startprogramm eine Meldung mit dem Grund
+
+### Sprachen, Hilfe und Handbuch
+- **Tschechisch** als neunte Programmsprache
+- Hilfe und Handbuch (Deutsch und Englisch) auf Stand 4.1
+
+Dank an RQ68 für die tschechische Übersetzung und an alle, die BRC
+getestet und Rückmeldungen gegeben haben – besonders Ingo und die Leser
+von Deskmodder.
+
+---
+
 ## v4.0 – 2026-11-15
 
 *Die deutsche Fassung dieses Abschnitts steht unter der englischen.*
